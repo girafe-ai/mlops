@@ -1,0 +1,11 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+tp world_size: 4  batch: 16
+step   0  loss 9.179
+step  10  loss 9.155
+step  20  loss 9.134
+step  30  loss 9.080
+step  40  loss 9.053
+elapsed        : 3.26 s
+tokens/sec     : 62,817  (single replica)
+peak memory    : 1.44 GiB
+final loss     : 9.058

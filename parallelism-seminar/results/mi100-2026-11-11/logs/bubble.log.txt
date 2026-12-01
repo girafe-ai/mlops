@@ -1,0 +1,7 @@
+m=  1  afab=75.00%  1f1b=75.00%  theory=75.00%
+m=  2  afab=60.00%  1f1b=60.00%  theory=60.00%
+m=  4  afab=42.86%  1f1b=42.86%  theory=42.86%
+m=  8  afab=27.27%  1f1b=27.27%  theory=27.27%
+m= 16  afab=15.79%  1f1b=15.79%  theory=15.79%
+m= 32  afab=8.57%  1f1b=8.57%  theory=8.57%
+saved bubble.csv and bubble.png

@@ -1,0 +1,5 @@
+# @package _global_.paths
+
+cityscapes_checkpoint: null
+cityscapes_input_dir: null
+artifacts_dir: inference-seminar/results

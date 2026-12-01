@@ -1,0 +1,13 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+world_size: 4  per-rank batch: 16  global batch: 64
+params: 27.4M
+step   0  loss 9.180
+step  10  loss 9.136
+step  20  loss 9.049
+step  30  loss 9.041
+step  40  loss 9.037
+
+elapsed        : 3.16 s
+tokens/sec     : 259,305  (global)
+peak memory    : 1.93 GiB  (rank 0)
+final loss     : 9.036

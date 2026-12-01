@@ -1,0 +1,11 @@
+params: 27.4M
+step   0  loss 9.175
+step  10  loss 9.174
+step  20  loss 9.136
+step  30  loss 9.088
+step  40  loss 9.069
+
+elapsed        : 2.90 s
+tokens/sec     : 70,576
+peak memory    : 1.83 GiB
+final loss     : 9.057

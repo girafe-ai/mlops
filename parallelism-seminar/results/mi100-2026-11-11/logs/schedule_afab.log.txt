@@ -1,0 +1,5 @@
+schedule   : afab
+stages     : 4
+microbatch : 8
+makespan   : 22
+bubble frac: 27.27%

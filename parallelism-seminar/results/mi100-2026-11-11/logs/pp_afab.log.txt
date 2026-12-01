@@ -1,0 +1,13 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+[rank1]:W1111 13:36:12.479000 1139 torch/distributed/pipelining/stage.py:1288] Deprecation warning: passing input_args and performing init-time shape inference is deprecated. PipelineStage now supports runtime shape inference using the real inputs provided to schedule step(). Either delete `input_args` arg to `PipelineStage` to opt-into runtime shape inference, or additionally pass `output_args` to `PipelineStage` to fully override shape inference.
+[rank0]:W1111 13:36:12.479000 1138 torch/distributed/pipelining/stage.py:1288] Deprecation warning: passing input_args and performing init-time shape inference is deprecated. PipelineStage now supports runtime shape inference using the real inputs provided to schedule step(). Either delete `input_args` arg to `PipelineStage` to opt-into runtime shape inference, or additionally pass `output_args` to `PipelineStage` to fully override shape inference.
+pp afab  stages=2  microbatches=4
+step   0  loss 9.179
+step  10  loss 9.155
+step  20  loss 9.134
+step  30  loss 9.080
+step  40  loss 9.053
+elapsed        : 3.88 s
+tokens/sec     : 52,842
+peak memory    : 0.72 GiB  (rank 0)
+final loss     : 9.058

@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-11",
+  "checks_passed": 20,
+  "checks_total": 20,
+  "training_steps": 50,
+  "training_runs": 11,
+  "additional_wrapper_training_runs": 4,
+  "initial_failure": {
+    "check": "notebook",
+    "reason": "Base image had Jupyter Core but no nbconvert",
+    "retry_exit_code": 0,
+    "resolution": "Installed nbconvert 7.17.2 and reran the unchanged notebook"
+  },
+  "metrics_finite": true,
+  "plots": {
+    "afab.png": {
+      "bytes": 37107,
+      "sha256": "ad2f99d79af16237711d5a25ab641e633a92f3a82cd6682da5dd83a380e075e2"
+    },
+    "1f1b.png": {
+      "bytes": 36770,
+      "sha256": "1306da6b629abb44e60d07922ee7c6bab035565740aded4862ee412f7816c921"
+    },
+    "bubble.png": {
+      "bytes": 40665,
+      "sha256": "ca8a0cd4e25972ce13446f764c9784d21287b48f90464de32bfb5c39e470e97a"
+    }
+  },
+  "image_digest": "sha256:6ff8baeaf42cb127669b47a03abb49eb632d860f35602bf4aac9d3ce605f868e"
+}

@@ -1,0 +1,142 @@
+{
+  "logs/environment.log.txt": {
+    "bytes": 3723,
+    "sha256": "047876acfba0c2478a91f1813ca7a10a987baef3aa495fc4b7655cf6b9a9fae7"
+  },
+  "status.tsv": {
+    "bytes": 229,
+    "sha256": "e86920f0064b468e1e20c77fa96cbf6ac62313dc176eac310a6f13f6526fe83a"
+  },
+  "logs/schedules.log.txt": {
+    "bytes": 164,
+    "sha256": "80f09ee9030479c14d2df76d437c480f0237a781f45c89caef106c41d322dc1d"
+  },
+  "logs/notebook.log.txt": {
+    "bytes": 3649,
+    "sha256": "f19dfe6d75ff6fde99476a560e6962800c8a9f8606c211ed77d7af30984b4fa7"
+  },
+  "logs/schedule_afab.log.txt": {
+    "bytes": 84,
+    "sha256": "511c528e7ba6e1ce281eddf7d17f13acfadc1eb3b75b7d5a61d0046fb2e3d016"
+  },
+  "plots/afab.png": {
+    "bytes": 37107,
+    "sha256": "ad2f99d79af16237711d5a25ab641e633a92f3a82cd6682da5dd83a380e075e2"
+  },
+  "logs/schedule_1f1b.log.txt": {
+    "bytes": 84,
+    "sha256": "f34d13c1d6c6148a9959bf997c7b1919b8c8620e4ea50c1dd8d5f94b772a64a5"
+  },
+  "plots/1f1b.png": {
+    "bytes": 36770,
+    "sha256": "1306da6b629abb44e60d07922ee7c6bab035565740aded4862ee412f7816c921"
+  },
+  "logs/bubble.log.txt": {
+    "bytes": 311,
+    "sha256": "19ae75a9cb7fbe7a73fc35896928d967cd9557fb1506404fc5e64c1a43cebf1f"
+  },
+  "logs/baseline.log.txt": {
+    "bytes": 217,
+    "sha256": "fea244dac41f083e2ff7777495b00893005f84e0286263af57a28c6805cd9e84"
+  },
+  "logs/tp_parity_2.log.txt": {
+    "bytes": 142,
+    "sha256": "e05e1bf37d0e443980b3f6f588533fe8f24633accf086d066f78528971616e13"
+  },
+  "logs/ddp_2.log.txt": {
+    "bytes": 359,
+    "sha256": "94c15722be577a032c3b0aead85dac6a30ae2eadab0410da70815b7aa923ffb4"
+  },
+  "logs/fsdp_2.log.txt": {
+    "bytes": 1261,
+    "sha256": "2c03d7ca8de3aa3e05dad91d38f5ed377fac9a5d1a953bfa3ce4cccf67def800"
+  },
+  "logs/notebook.initial.log.txt": {
+    "bytes": 817,
+    "sha256": "3bec6c64c1c5fba028bf3108a64559ba0ee65a4b180dfc9d26071bb826232992"
+  },
+  "logs/tp_manual_2.log.txt": {
+    "bytes": 317,
+    "sha256": "77ac31eb61f3448f6ffcbe0f6b0897dd94366979afb49b8a629f5059d23e44f2"
+  },
+  "env_check.executed.ipynb": {
+    "bytes": 8019,
+    "sha256": "0aaeead8abbf70d79ade5b0030dbbb11ecb8ea6d3dd7eccceff40649ba97e745"
+  },
+  "logs/tp_dtensor_2.log.txt": {
+    "bytes": 296,
+    "sha256": "51e601fedf6fcb9acf6816beba57b44c1be62fafa8f7dae80828ccd9774c16c0"
+  },
+  "logs/tp_parity_4.log.txt": {
+    "bytes": 142,
+    "sha256": "1351b7e4422ddcd8b560fc4cca1825de89bd5e92dcb37af2d683508c8b65a0c8"
+  },
+  "hardware.json": {
+    "bytes": 2686,
+    "sha256": "cc418727be2fd3127e93afcb24b9ae3fb25247272c6d1dd4e8a890862699f73e"
+  },
+  "logs/ddp_4.log.txt": {
+    "bytes": 359,
+    "sha256": "dbd89f12decad3c527ddede4ee1e72b9189726829467f06bf7cf531b27b82325"
+  },
+  "logs/fsdp_4.log.txt": {
+    "bytes": 1261,
+    "sha256": "783e9691357eb2f8e314a6c6594a25292b64ddedbc0456877395869f31cc592e"
+  },
+  "logs/tp_manual_4.log.txt": {
+    "bytes": 317,
+    "sha256": "2ec56603d7c488d6ac8a847e0f65c6cc850e1fb6a692fd4538cbd31d8894626d"
+  },
+  "logs/tp_dtensor_4.log.txt": {
+    "bytes": 296,
+    "sha256": "afdd9219296c1f8c25d197c785592454ee1b02a31e557a883cb4dd876024bb9f"
+  },
+  "logs/pp_afab.log.txt": {
+    "bytes": 1223,
+    "sha256": "ab772087cdf28b5f9904951d46aa2465c6d3eba46de167b76c53712caa95f29a"
+  },
+  "logs/pp_1f1b.log.txt": {
+    "bytes": 1223,
+    "sha256": "7202c77c9d556a01de72fdede38611727834e7018cbe188cd17dfebf162b843c"
+  },
+  "metrics.csv": {
+    "bytes": 438,
+    "sha256": "66afeb6833282957b4682e85618fbd589dbbea08216f9f675c9866f41f8f78cc"
+  },
+  "logs/data_parallel_wrapper.log.txt": {
+    "bytes": 3482,
+    "sha256": "31503a722fdb09d5f9f628967420fe7eeee82a899700d175464fd5a30d58716f"
+  },
+  "status.final.tsv": {
+    "bytes": 253,
+    "sha256": "9a7da39434ecd423e2735063bf46790664fbac7acf34b9d53b86c7b5fa278400"
+  },
+  "wrapper_metrics.csv": {
+    "bytes": 190,
+    "sha256": "2ab08d7d904fb52004a47312fb073b15f9fccaf92990a1e6ff11d8ab21eeb9ab"
+  },
+  "logs/suite.initial.log.txt": {
+    "bytes": 409,
+    "sha256": "42a837a45215479b0da6eee646614bbf9d0431aec7ffee9b7a5c216b9f9514f9"
+  },
+  "logs/install-notebook.log.txt": {
+    "bytes": 6303,
+    "sha256": "a9e0094b5e9755f58e42a62dc0b62872839ed6cc40d05fe058d2c188bc9886fa"
+  },
+  "bubble.csv": {
+    "bytes": 325,
+    "sha256": "95ef597bb9c64afd752ae368413f63917304875dfa7c1bd018f3b023e46caade"
+  },
+  "summary.json": {
+    "bytes": 909,
+    "sha256": "e1d8964ad75b1c351d46851695b33f88e3b6ed273eaf84bfe7f8155944ce454f"
+  },
+  "plots/bubble.png": {
+    "bytes": 40665,
+    "sha256": "ca8a0cd4e25972ce13446f764c9784d21287b48f90464de32bfb5c39e470e97a"
+  },
+  "config.yaml": {
+    "bytes": 224,
+    "sha256": "e0df371d2d32fd6d3e2c96d4ab9598551ea7f93ecf1fbdf2ccfd7f316eb5f579"
+  }
+}

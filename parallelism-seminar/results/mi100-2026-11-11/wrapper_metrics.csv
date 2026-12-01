@@ -1,0 +1,5 @@
+tag,world_size,elapsed_s,tokens_per_sec,peak_mem_gb,final_loss
+ddp,2,3.19,128311,1.929,9.039
+fsdp,2,3.92,104526,1.713,9.039
+ddp,4,3.07,266713,1.929,9.036
+fsdp,4,3.92,209217,1.639,9.036

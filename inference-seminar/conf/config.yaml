@@ -1,0 +1,14 @@
+defaults:
+  - paths: default
+  - model: cityscapes_unet
+  - export: default
+  - benchmark: default
+  - custom_op: default
+  - fil: default
+  - _self_
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.artifacts_dir}/hydra/${now:%Y-%m-%d}/${now:%H-%M-%S}

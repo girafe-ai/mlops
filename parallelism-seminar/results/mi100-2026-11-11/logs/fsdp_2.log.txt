@@ -1,0 +1,36 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+world_size: 2  per-rank batch: 16
+FullyShardedDataParallel(
+  (_fsdp_wrapped_module): TinyTransformer(
+    (tok_emb): Embedding(8192, 512)
+    (pos_emb): Embedding(256, 512)
+    (blocks): ModuleList(
+      (0-5): 6 x FullyShardedDataParallel(
+        (_fsdp_wrapped_module): Block(
+          (ln1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+          (attn): CausalSelfAttention(
+            (qkv): Linear(in_features=512, out_features=1536, bias=False)
+            (proj): Linear(in_features=512, out_features=512, bias=False)
+          )
+          (ln2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+          (mlp): MLP(
+            (fc1): Linear(in_features=512, out_features=2048, bias=False)
+            (fc2): Linear(in_features=2048, out_features=512, bias=False)
+          )
+        )
+      )
+    )
+    (ln_f): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+    (head): Linear(in_features=512, out_features=8192, bias=False)
+  )
+)
+step   0  loss 9.171
+step  10  loss 9.161
+step  20  loss 9.089
+step  30  loss 9.053
+step  40  loss 9.049
+
+elapsed        : 3.93 s
+tokens/sec     : 104,141  (global)
+peak memory    : 1.71 GiB  (rank 0)
+final loss     : 9.039

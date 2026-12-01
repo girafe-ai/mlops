@@ -1,0 +1,75 @@
+[NbConvertApp] Converting notebook 00_setup/env_check.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+
+
+============================ ROCm System Management Interface ============================
+====================================== Product Info ======================================
+GPU[0]		: Card Series: 		Arcturus GL-XL [Instinct MI100]
+GPU[0]		: Card Model: 		0x738c
+GPU[0]		: Card Vendor: 		Advanced Micro Devices, Inc. [AMD/ATI]
+GPU[0]		: Card SKU: 		D3431401
+GPU[0]		: Subsystem ID: 	0x0c34
+GPU[0]		: Device Rev: 		0x01
+GPU[0]		: Node ID: 		6
+GPU[0]		: GUID: 		33624
+GPU[0]		: GFX Version: 		gfx9008
+GPU[1]		: Card Series: 		Arcturus GL-XL [Instinct MI100]
+GPU[1]		: Card Model: 		0x738c
+GPU[1]		: Card Vendor: 		Advanced Micro Devices, Inc. [AMD/ATI]
+GPU[1]		: Card SKU: 		D3431401
+GPU[1]		: Subsystem ID: 	0x0c34
+GPU[1]		: Device Rev: 		0x01
+GPU[1]		: Node ID: 		7
+GPU[1]		: GUID: 		46111
+GPU[1]		: GFX Version: 		gfx9008
+GPU[2]		: Card Series: 		Arcturus GL-XL [Instinct MI100]
+GPU[2]		: Card Model: 		0x738c
+GPU[2]		: Card Vendor: 		Advanced Micro Devices, Inc. [AMD/ATI]
+GPU[2]		: Card SKU: 		D3431401
+GPU[2]		: Subsystem ID: 	0x0c34
+GPU[2]		: Device Rev: 		0x01
+GPU[2]		: Node ID: 		8
+GPU[2]		: GUID: 		60886
+GPU[2]		: GFX Version: 		gfx9008
+GPU[3]		: Card Series: 		Arcturus GL-XL [Instinct MI100]
+GPU[3]		: Card Model: 		0x738c
+GPU[3]		: Card Vendor: 		Advanced Micro Devices, Inc. [AMD/ATI]
+GPU[3]		: Card SKU: 		D3431401
+GPU[3]		: Subsystem ID: 	0x0c34
+GPU[3]		: Device Rev: 		0x01
+GPU[3]		: Node ID: 		9
+GPU[3]		: GUID: 		48661
+GPU[3]		: GFX Version: 		gfx9008
+==========================================================================================
+================================ Weight between two GPUs =================================
+       GPU0         GPU1         GPU2         GPU3
+GPU0   0            15           15           15
+GPU1   15           0            15           15
+GPU2   15           15           0            15
+GPU3   15           15           15           0
+
+================================= Hops between two GPUs ==================================
+       GPU0         GPU1         GPU2         GPU3
+GPU0   0            1            1            1
+GPU1   1            0            1            1
+GPU2   1            1            0            1
+GPU3   1            1            1            0
+
+=============================== Link Type between two GPUs ===============================
+       GPU0         GPU1         GPU2         GPU3
+GPU0   0            XGMI         XGMI         XGMI
+GPU1   XGMI         0            XGMI         XGMI
+GPU2   XGMI         XGMI         0            XGMI
+GPU3   XGMI         XGMI         XGMI         0
+
+======================================= Numa Nodes =======================================
+GPU[0]		: (Topology) Numa Node: 1
+GPU[0]		: (Topology) Numa Affinity: 1
+GPU[1]		: (Topology) Numa Node: 1
+GPU[1]		: (Topology) Numa Affinity: 1
+GPU[2]		: (Topology) Numa Node: 1
+GPU[2]		: (Topology) Numa Affinity: 1
+GPU[3]		: (Topology) Numa Node: 1
+GPU[3]		: (Topology) Numa Affinity: 1
+================================== End of ROCm SMI Log ===================================
+[NbConvertApp] Writing 8017 bytes to validation-run/env_check.executed.ipynb

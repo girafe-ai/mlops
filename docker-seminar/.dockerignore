@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.git/
+.venv/
+outputs/
+**/outputs/
+.cache/
+.env
+.env.*
+*.tar
+layers-unpacked/
+image-contents/
+*.egg-info/
+data/

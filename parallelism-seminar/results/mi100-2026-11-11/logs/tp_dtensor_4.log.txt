@@ -1,0 +1,11 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+dtensor tp world_size: 4
+step   0  loss 9.179
+step  10  loss 9.155
+step  20  loss 9.134
+step  30  loss 9.080
+step  40  loss 9.053
+elapsed        : 4.01 s
+tokens/sec     : 51,021
+peak memory    : 1.44 GiB
+final loss     : 9.058

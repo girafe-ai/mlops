@@ -1,0 +1,20 @@
+# @package _global_.fil
+
+device: cpu
+require_nvforest: false
+dataset:
+  n_samples: 20000
+  n_features: 32
+  n_informative: 16
+  n_classes: 4
+  seed: 42
+training:
+  max_depth: 6
+  n_estimators: 80
+  learning_rate: 0.08
+inference:
+  batch_size: 1024
+  warmup_runs: 3
+  timed_runs: 20
+results_csv: ${paths.artifacts_dir}/forest_benchmarks.csv
+model_path: ${paths.artifacts_dir}/xgboost_model.ubj

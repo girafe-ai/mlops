@@ -1,0 +1,8 @@
+hydra-core>=1.3,<2
+numpy>=1.26,<3
+onnx>=1.16,<2
+onnxruntime-extensions>=0.15,<1
+Pillow>=10,<13
+torch>=2.4,<3
+xgboost>=2.1,<3.1
+scikit-learn>=1.4,<2

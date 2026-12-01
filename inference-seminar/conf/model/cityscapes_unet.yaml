@@ -1,0 +1,12 @@
+# @package _global_.model
+
+num_classes: 3
+base_channels: 16
+seed: 42
+height: 256
+width: 512
+batch_size: 1
+cpu_threads: 4
+device: auto
+opset: 17
+dynamic_batch: true

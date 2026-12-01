@@ -1,0 +1,6 @@
+test_dependencies_and_bubble (test_schedules.ScheduleTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+OK

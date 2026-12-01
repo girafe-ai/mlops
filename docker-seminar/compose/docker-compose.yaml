@@ -1,0 +1,44 @@
+services:
+  train-default:
+    image: catboost-train:single
+    build:
+      context: ..
+      dockerfile: plain/Dockerfile
+    volumes:
+      - ./outputs/default:/outputs
+      - data-cache:/data
+    environment:
+      - LEARNING_RATE=0.1
+      - DEPTH=6
+      - ITERATIONS=500
+
+  train-deep:
+    image: catboost-train:single
+    build:
+      context: ..
+      dockerfile: plain/Dockerfile
+    volumes:
+      - ./outputs/deep:/outputs
+      - data-cache:/data
+    environment:
+      - LEARNING_RATE=0.05
+      - DEPTH=10
+      - ITERATIONS=1000
+
+  train-fast:
+    image: catboost-train:single
+    build:
+      context: ..
+      dockerfile: plain/Dockerfile
+    volumes:
+      - ./outputs/fast:/outputs
+      - data-cache:/data
+    environment:
+      - LEARNING_RATE=0.3
+      - DEPTH=4
+      - ITERATIONS=200
+
+volumes:
+  data-cache:
+    external: true
+    name: docker-seminar-data

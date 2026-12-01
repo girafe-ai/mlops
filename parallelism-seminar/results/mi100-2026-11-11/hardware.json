@@ -1,0 +1,59 @@
+{
+  "python": "3.10.12",
+  "torch": "2.7.1+rocm6.3",
+  "hip": "6.3.42131-fa1d09cbd",
+  "nccl_backend": true,
+  "devices": [
+    {
+      "index": 0,
+      "name": "AMD Radeon Graphics",
+      "gcn_arch": "gfx908:sramecc+:xnack-",
+      "memory_bytes": 34342961152
+    },
+    {
+      "index": 1,
+      "name": "AMD Radeon Graphics",
+      "gcn_arch": "gfx908:sramecc+:xnack-",
+      "memory_bytes": 34342961152
+    },
+    {
+      "index": 2,
+      "name": "AMD Radeon Graphics",
+      "gcn_arch": "gfx908:sramecc+:xnack-",
+      "memory_bytes": 34342961152
+    },
+    {
+      "index": 3,
+      "name": "AMD Radeon Graphics",
+      "gcn_arch": "gfx908:sramecc+:xnack-",
+      "memory_bytes": 34342961152
+    }
+  ],
+  "packages": {
+    "hydra-core": "1.3.2",
+    "omegaconf": "2.3.0",
+    "matplotlib": "3.9.0",
+    "pandas": "2.2.2",
+    "nbconvert": "7.17.2",
+    "ipykernel": "7.3.0"
+  },
+  "source_sha256": {
+    "00_setup/conf_utils.py": "4f3c6efaba3dce0610a0bdbabc7c9b02a270c47e6ca9dd545363179d35e35796",
+    "00_setup/env_check.py": "89ebde5fd1917d5d87f688069667bb6b2b3f05f8f9b4aee30465f8be01655ef4",
+    "00_setup/dist_utils.py": "3cb07a04fcce685c5d873632ae8db393fe5beca20ba1ee513a4a7a005d993e1f",
+    "tests/test_schedules.py": "3388a76d199d4c01263ee7b0842091abda07ee4ea541d21b4a12baf93d06ab85",
+    "tests/check_tp.py": "3035f957b14ed3bc4bb75eb889d59e096f34ebc97c949a3f38233f6cdd0be52a",
+    "02_data_parallel/train_fsdp.py": "0337e1f986f7bff4a59cba622628493db1a6fadb42010fb29cac23f6bc4d25c9",
+    "02_data_parallel/train_ddp.py": "3191ca54b660066ca4f9a93c6e6371a2b3e220dcaff96b7497d996eac04f73f9",
+    "04_pipeline_parallel/train_pp_1f1b.py": "9bf109fa403b8425f3eb5f7ca9963ca7df264f739d760242e839ce4839677de3",
+    "04_pipeline_parallel/bubble_experiment.py": "945aab22bb1b9bc89b8c34bcfd010ca1dae8fcd45ff598d860e6db6c3809b672",
+    "04_pipeline_parallel/train_pp_afab.py": "aaee260eb9f0b3e69148c9ef50c4a89a663d7759b0af5dd4e00eb6241c9c04ff",
+    "04_pipeline_parallel/schedule_viz.py": "97c578d4684bb2598c96759d630af2edb99276ae6ea0c18ab14a0fc02b78dec8",
+    "01_baseline/model.py": "1e2ebbbd09fdce15d3e850e8c1a415568ab37ca4a876a9da92b2593a9ce5779a",
+    "01_baseline/train.py": "22518e8efebc61a4c6483043f86a75ae35114d82da70ac98a346c758d210fca8",
+    "01_baseline/data.py": "58905b1e3ad81f64d54812b91b4105eade09ae526694c452d797b764df961d8f",
+    "03_tensor_parallel/train_tp_dtensor.py": "057caf009ce3aece6f8982e36752d1636f66169ed42ea144e0c87d902aa8a752",
+    "03_tensor_parallel/train_tp_manual.py": "953aeb5f52c5422edc0c93722f266a3189ad81bab539dc24bbb7c96c6a1ef3b0",
+    "03_tensor_parallel/tp_layers.py": "1088aa7c0f84244dc661ab5305a2b9547068a8a23abb918d53f7e496324a3e69"
+  }
+}
