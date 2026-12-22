@@ -1,0 +1,5 @@
+url: localhost:8000
+model_name: shapes
+height: 256
+width: 512
+batch_size: 1

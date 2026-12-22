@@ -1,0 +1,98 @@
+{
+  "info": {
+    "description": "YOLOv7 CPU predictions at score >= 0.25, before human review"
+  },
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "dog",
+      "supercategory": "animal"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "dog1.jpg",
+      "width": 735,
+      "height": 490
+    },
+    {
+      "id": 2,
+      "file_name": "dog2.jpg",
+      "width": 3024,
+      "height": 4032
+    },
+    {
+      "id": 3,
+      "file_name": "dog3.jpg",
+      "width": 3280,
+      "height": 1840
+    },
+    {
+      "id": 4,
+      "file_name": "dog4-pair.jpg",
+      "width": 640,
+      "height": 384
+    },
+    {
+      "id": 5,
+      "file_name": "dog5-empty.jpg",
+      "width": 640,
+      "height": 384
+    },
+    {
+      "id": 6,
+      "file_name": "dog6-tiny.jpg",
+      "width": 640,
+      "height": 384
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [104, 31, 439, 434],
+      "area": 190526,
+      "iscrowd": 0,
+      "score": 0.9703
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [795, 1175, 1866, 2113],
+      "area": 3942858,
+      "iscrowd": 0,
+      "score": 0.9229
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [418, 259, 2086, 1189],
+      "area": 2480254,
+      "iscrowd": 0,
+      "score": 0.9621
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [420, 122, 156, 176],
+      "area": 27456,
+      "iscrowd": 0,
+      "score": 0.9654
+    },
+    {
+      "id": 5,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [57, 107, 173, 172],
+      "area": 29756,
+      "iscrowd": 0,
+      "score": 0.9641
+    }
+  ]
+}

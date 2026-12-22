@@ -1,0 +1,43 @@
+services:
+  studio:
+    image: heartexlabs/label-studio:1.23.2
+    environment:
+      ML_BLOCK_LOCAL_IP: "false"
+      LATEST_VERSION_CHECK: "false"
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - studio-data:/label-studio/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()",
+        ]
+      interval: 5s
+      timeout: 3s
+      start_period: 30s
+      retries: 12
+  sentiment:
+    build:
+      context: ../scripts
+      dockerfile: Dockerfile.label-studio-ml
+    volumes:
+      - ../models/sentiment:/models:ro
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "from urllib.request import urlopen; urlopen('http://127.0.0.1:9090/health', timeout=2).close()",
+        ]
+      interval: 5s
+      timeout: 3s
+      start_period: 20s
+      retries: 6
+
+volumes:
+  studio-data:

@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+WORKDIR /app
+RUN python -m pip install --no-cache-dir 'Flask>=3.1,<4' 'numpy>=1.26,<3' 'onnxruntime>=1.20,<2' 'tokenizers>=0.21,<1'
+COPY label_studio_backend.py sentiment.py ./
+ENV SENTIMENT_MODEL_DIR=/models ML_BACKEND_BIND=0.0.0.0
+CMD ["python", "label_studio_backend.py"]

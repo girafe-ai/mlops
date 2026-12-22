@@ -1,0 +1,302 @@
+[
+  {
+    "data": {
+      "review_id": 1,
+      "text": "The product arrived quickly and works exactly as expected."
+    }
+  },
+  {
+    "data": {
+      "review_id": 2,
+      "text": "The app keeps crashing whenever I try to open my profile."
+    }
+  },
+  {
+    "data": {
+      "review_id": 3,
+      "text": "The service was okay, but nothing special."
+    }
+  },
+  {
+    "data": {
+      "review_id": 4,
+      "text": "I really liked the design and the build quality."
+    }
+  },
+  {
+    "data": {
+      "review_id": 5,
+      "text": "The delivery was late and the box was damaged."
+    }
+  },
+  {
+    "data": {
+      "review_id": 6,
+      "text": "The hotel room was clean, but the location was inconvenient."
+    }
+  },
+  {
+    "data": {
+      "review_id": 7,
+      "text": "Customer support answered my question in less than five minutes."
+    }
+  },
+  {
+    "data": {
+      "review_id": 8,
+      "text": "The food was cold and the portions were too small."
+    }
+  },
+  {
+    "data": {
+      "review_id": 9,
+      "text": "The website is simple to use and easy to understand."
+    }
+  },
+  {
+    "data": {
+      "review_id": 10,
+      "text": "The movie was average and I probably would not watch it again."
+    }
+  },
+  {
+    "data": {
+      "review_id": 11,
+      "text": "The headphones sound great and feel comfortable."
+    }
+  },
+  {
+    "data": {
+      "review_id": 12,
+      "text": "The installation process was confusing and frustrating."
+    }
+  },
+  {
+    "data": {
+      "review_id": 13,
+      "text": "The restaurant was quiet, and the meal was acceptable."
+    }
+  },
+  {
+    "data": {
+      "review_id": 14,
+      "text": "I am very happy with this purchase."
+    }
+  },
+  {
+    "data": {
+      "review_id": 15,
+      "text": "The battery stopped working after two days."
+    }
+  },
+  {
+    "data": {
+      "review_id": 16,
+      "text": "The course explained the basics clearly and helped me a lot."
+    }
+  },
+  {
+    "data": {
+      "review_id": 17,
+      "text": "The package arrived on time, but the product looked different from the picture."
+    }
+  },
+  {
+    "data": {
+      "review_id": 18,
+      "text": "The staff were friendly and made us feel welcome."
+    }
+  },
+  {
+    "data": {
+      "review_id": 19,
+      "text": "The software update made the system slower."
+    }
+  },
+  {
+    "data": {
+      "review_id": 20,
+      "text": "The book was informative, though some chapters were repetitive."
+    }
+  },
+  {
+    "data": {
+      "review_id": 21,
+      "text": "This camera takes sharp photos even in low light."
+    }
+  },
+  {
+    "data": {
+      "review_id": 22,
+      "text": "The chair is uncomfortable and feels cheaply made."
+    }
+  },
+  {
+    "data": {
+      "review_id": 23,
+      "text": "The meeting was useful, but a little too long."
+    }
+  },
+  {
+    "data": {
+      "review_id": 24,
+      "text": "The coffee tasted fresh and the service was excellent."
+    }
+  },
+  {
+    "data": {
+      "review_id": 25,
+      "text": "The instructions were unclear, and I could not finish the setup."
+    }
+  },
+  {
+    "data": {
+      "review_id": 26,
+      "text": "The room had everything I needed for a short stay."
+    }
+  },
+  {
+    "data": {
+      "review_id": 27,
+      "text": "The phone is fast, reliable, and easy to use."
+    }
+  },
+  {
+    "data": {
+      "review_id": 28,
+      "text": "The screen froze several times during the presentation."
+    }
+  },
+  {
+    "data": {
+      "review_id": 29,
+      "text": "The event was organized reasonably well."
+    }
+  },
+  {
+    "data": {
+      "review_id": 30,
+      "text": "The shoes fit perfectly and are very comfortable."
+    }
+  },
+  {
+    "data": {
+      "review_id": 31,
+      "text": "The delivery driver left the package at the wrong address."
+    }
+  },
+  {
+    "data": {
+      "review_id": 32,
+      "text": "The lesson covered the topic, but it did not go very deep."
+    }
+  },
+  {
+    "data": {
+      "review_id": 33,
+      "text": "The interface looks modern and works smoothly."
+    }
+  },
+  {
+    "data": {
+      "review_id": 34,
+      "text": "The table arrived with scratches on the surface."
+    }
+  },
+  {
+    "data": {
+      "review_id": 35,
+      "text": "The train journey was normal and arrived close to schedule."
+    }
+  },
+  {
+    "data": {
+      "review_id": 36,
+      "text": "The game is fun, creative, and worth the price."
+    }
+  },
+  {
+    "data": {
+      "review_id": 37,
+      "text": "The printer often jams and wastes paper."
+    }
+  },
+  {
+    "data": {
+      "review_id": 38,
+      "text": "The product description was accurate, but the color was slightly different."
+    }
+  },
+  {
+    "data": {
+      "review_id": 39,
+      "text": "The doctor explained everything carefully and respectfully."
+    }
+  },
+  {
+    "data": {
+      "review_id": 40,
+      "text": "The checkout process failed twice before my payment worked."
+    }
+  },
+  {
+    "data": {
+      "review_id": 41,
+      "text": "The museum was interesting and the exhibits were well presented."
+    }
+  },
+  {
+    "data": {
+      "review_id": 42,
+      "text": "The soup was too salty and the bread was stale."
+    }
+  },
+  {
+    "data": {
+      "review_id": 43,
+      "text": "The lecture was neither bad nor especially impressive."
+    }
+  },
+  {
+    "data": {
+      "review_id": 44,
+      "text": "The laptop runs quietly and handles my daily work very well."
+    }
+  },
+  {
+    "data": {
+      "review_id": 45,
+      "text": "The order was missing two items."
+    }
+  },
+  {
+    "data": {
+      "review_id": 46,
+      "text": "The gym has basic equipment and average facilities."
+    }
+  },
+  {
+    "data": {
+      "review_id": 47,
+      "text": "The new update fixed the main problem I had."
+    }
+  },
+  {
+    "data": {
+      "review_id": 48,
+      "text": "The jacket looks nice, but the material feels average."
+    }
+  },
+  {
+    "data": {
+      "review_id": 49,
+      "text": "The taxi driver was rude and took a longer route."
+    }
+  },
+  {
+    "data": {
+      "review_id": 50,
+      "text": "The store was clean, the staff were polite, and the prices were fair."
+    }
+  }
+]

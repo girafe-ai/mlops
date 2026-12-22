@@ -1,0 +1,50 @@
+ID first
+A reused 0 of 848 tokens | 41.9 ms
+B reused 16 of 847 tokens | 281.2 ms
+C reused 16 of 848 tokens | 259.4 ms
+Guide first
+A reused 0 of 848 tokens | 36.1 ms
+B reused 832 of 847 tokens | 74.3 ms
+C reused 832 of 848 tokens | 74.2 ms
+Accepted: 0 / 8
+['15|20:30', '15|20:30', '15|21:10', '15|20:30', '15|20:15', '15|20:30', '15|20:30', '15|21:30']
+Budget: 4 Accepted: 0 / 8
+'12|1' expected 12|19:30
+'17|1' expected 17|18:05
+'25:0' expected 25|21:10
+'9|16' expected 9|16:45
+'14|2' expected 14|20:15
+'11|1' expected 11|17:20
+'3 credits|2' expected 16|22:00
+'21|1' expected 21|19:55
+Budget: 12 Accepted: 6 / 8
+'25:00' expected 25|21:10
+'3 credits|22:00' expected 16|22:00
+Budget: 32 Accepted: 6 / 8
+'25:00' expected 25|21:10
+'3 credits|22:00' expected 16|22:00
+vLLM
+batch   total s   req/s   out tok/s   exact   length stops
+    1     0.967     8.3        70.3   18/24        0
+    4     0.305    26.2       223.0   18/24        0
+    8     0.152    52.6       447.3   18/24        0
+Batch 1: 6.2 correct records/s
+Batch 4: 19.7 correct records/s
+Batch 8: 39.5 correct records/s
+SGLang
+batch   total s   req/s   out tok/s   exact   length stops
+    1     2.819     2.8        24.1   18/24        0
+    4     0.763    10.5        89.2   18/24        0
+    8     0.384    20.8       177.0   18/24        0
+Batch 1: 2.1 correct records/s
+Batch 4: 7.9 correct records/s
+Batch 8: 15.6 correct records/s
+Expected | vLLM | SGLang
+12|19:30 '12|19:30' '12|19:30'
+17|18:05 '17|18:05' '17|18:05'
+25|21:10 '25:00' '25:00'
+9|16:45 '9|16:45' '9|16:45'
+14|20:15 '14|20:15' '14|20:15'
+11|17:20 '11|17:20' '11|17:20'
+16|22:00 '3 credits|22:00' '3 credits|22:00'
+21|19:55 '21|19:55' '21|19:55'

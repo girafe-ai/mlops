@@ -1,0 +1,26 @@
+[
+  {
+    "data": {
+      "pair_id": "app-profile",
+      "review": "The app keeps crashing whenever I try to open my profile.",
+      "answer_a": "Sorry the app crashes when you open your profile. Can you share your phone model, operating system and app version so we can investigate?",
+      "answer_b": "The app is now fixed. You can open your profile as usual."
+    }
+  },
+  {
+    "data": {
+      "pair_id": "damaged-delivery",
+      "review": "The delivery was late and the box was damaged.",
+      "answer_a": "Your refund has already been issued, and your replacement will arrive tomorrow.",
+      "answer_b": "I'm sorry the delivery was late and the box arrived damaged. Please send your order number and a photo of the package so we can review the available options."
+    }
+  },
+  {
+    "data": {
+      "pair_id": "location",
+      "review": "The hotel room was clean, but the location was inconvenient.",
+      "answer_a": "Thank you for the feedback. Was it difficult to reach a particular destination from the hotel? That will help us improve our directions.",
+      "answer_b": "Thanks for letting us know. Could you share where you were trying to get to? We can use that to improve the directions we give guests."
+    }
+  }
+]

@@ -1,0 +1,7 @@
+numpy
+tritonclient[http,grpc]
+matplotlib
+pandas
+pillow
+hydra-core
+tabulate

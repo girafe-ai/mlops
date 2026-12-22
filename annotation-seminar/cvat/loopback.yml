@@ -1,0 +1,10 @@
+services:
+  traefik:
+    ports: !override
+      - "127.0.0.1:8080:8080"
+  cvat_server:
+    environment:
+      CVAT_NUCLIO_INVOKE_METHOD: dashboard
+  cvat_worker_annotation:
+    environment:
+      CVAT_NUCLIO_INVOKE_METHOD: dashboard

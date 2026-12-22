@@ -1,0 +1,90 @@
+x-tensorrt: &tensorrt
+  image: nvcr.io/nvidia/tensorrt:24.02-py3
+  gpus: all
+  volumes:
+    - ./artifacts:/artifacts
+  working_dir: /artifacts
+
+services:
+  trtexec-build:
+    <<: *tensorrt
+    volumes:
+      - ./artifacts:/artifacts
+      - ../inference-seminar/artifacts/shapes-tinyunet.onnx:/model.onnx:ro
+    command: >
+      trtexec
+      --onnx=/model.onnx
+      --saveEngine=shapes.plan
+      --fp16
+      --minShapes=input:1x3x256x512
+      --optShapes=input:4x3x256x512
+      --maxShapes=input:8x3x256x512
+
+  trtexec-benchmark-b1:
+    <<: *tensorrt
+    command: >
+      trtexec
+      --loadEngine=shapes.plan
+      --shapes=input:1x3x256x512
+      --warmUp=500
+      --duration=10
+
+  trtexec-benchmark-b2:
+    <<: *tensorrt
+    command: >
+      trtexec
+      --loadEngine=shapes.plan
+      --shapes=input:2x3x256x512
+      --warmUp=500
+      --duration=10
+
+  trtexec-benchmark-b4:
+    <<: *tensorrt
+    command: >
+      trtexec
+      --loadEngine=shapes.plan
+      --shapes=input:4x3x256x512
+      --warmUp=500
+      --duration=10
+
+  trtexec-benchmark-b8:
+    <<: *tensorrt
+    command: >
+      trtexec
+      --loadEngine=shapes.plan
+      --shapes=input:8x3x256x512
+      --warmUp=500
+      --duration=10
+
+  triton:
+    image: nvcr.io/nvidia/tritonserver:24.02-py3
+    gpus: all
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8001:8001"
+      - "127.0.0.1:8002:8002"
+    volumes:
+      - ./models:/models:ro
+    command: tritonserver --model-repository=/models --disable-auto-complete-config
+
+  triton-pipeline:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.triton-pipeline
+    image: triton-seminar-pipeline:24.02
+    gpus: all
+    shm_size: 256mb
+    ports:
+      - "127.0.0.1:8100:8000"
+      - "127.0.0.1:8101:8001"
+      - "127.0.0.1:8102:8002"
+    volumes:
+      - ./models_pipeline:/models:ro
+    command: tritonserver --model-repository=/models --disable-auto-complete-config
+
+  perf-analyzer:
+    image: nvcr.io/nvidia/tritonserver:24.02-py3-sdk
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    entrypoint: ["perf_analyzer"]

@@ -1,0 +1,422 @@
+[
+  {
+    "mode": "graphs",
+    "policy": [32, 0, 1],
+    "clients": 8,
+    "hits": 11,
+    "cut": 0,
+    "p95_ttft_ms": 506.6792368888855,
+    "p95_e2e_ms": 1077.0925879478455,
+    "seconds": 1.1440984606742859,
+    "samples": [
+      {
+        "answer": "The accessible route starts at the south gate.",
+        "ttft_ms": 153.41215580701828,
+        "e2e_ms": 556.4650967717171,
+        "truncated": false,
+        "question": "Which gate starts the accessible garden route?",
+        "fact_found": true
+      },
+      {
+        "answer": "Adults pay 9 credits for entry to the glasshouse.",
+        "ttft_ms": 152.97727286815643,
+        "e2e_ms": 681.6171109676361,
+        "truncated": false,
+        "question": "How much is adult admission to the glasshouse?",
+        "fact_found": false
+      },
+      {
+        "answer": "The orchid room is closed on Wednesdays for maintenance.",
+        "ttft_ms": 506.6792368888855,
+        "e2e_ms": 687.0453134179115,
+        "truncated": false,
+        "question": "When is the orchid room closed for maintenance?",
+        "fact_found": true
+      },
+      {
+        "answer": "To park your bike at the botanical garden, you should reserve a bicycle space at the pier office before boarding the ferry.",
+        "ttft_ms": 506.2693655490875,
+        "e2e_ms": 1077.0925879478455,
+        "truncated": false,
+        "question": "Where can I park my bike at the garden?",
+        "fact_found": false
+      },
+      {
+        "answer": "A library tablet can be borrowed for up to two hours.",
+        "ttft_ms": 505.6709945201874,
+        "e2e_ms": 680.5404052138329,
+        "truncated": false,
+        "question": "How long can a visitor borrow a library tablet?",
+        "fact_found": true
+      },
+      {
+        "answer": "To borrow a tablet, you should book at least one day ahead.",
+        "ttft_ms": 504.88609820604324,
+        "e2e_ms": 690.7522156834602,
+        "truncated": false,
+        "question": "What document do I need to borrow a tablet?",
+        "fact_found": false
+      },
+      {
+        "answer": "The quiet study room is upstairs.",
+        "ttft_ms": 504.61066514253616,
+        "e2e_ms": 546.8054562807083,
+        "truncated": false,
+        "question": "Where is the quiet study room?",
+        "fact_found": true
+      },
+      {
+        "answer": "The Saturday reading session begins at 10:30.",
+        "ttft_ms": 504.27623093128204,
+        "e2e_ms": 684.5445036888123,
+        "truncated": false,
+        "question": "What time does the Saturday reading session begin?",
+        "fact_found": true
+      },
+      {
+        "answer": "The coastal trail starts at the old railway bridge.",
+        "ttft_ms": 125.18778443336487,
+        "e2e_ms": 443.97836923599243,
+        "truncated": false,
+        "question": "Where does the coastal trail start?",
+        "fact_found": true
+      },
+      {
+        "answer": "The coastal trail is 8 kilometers long.",
+        "ttft_ms": 119.1587746143341,
+        "e2e_ms": 431.8128302693367,
+        "truncated": false,
+        "question": "How long is the coastal trail in kilometres?",
+        "fact_found": true
+      },
+      {
+        "answer": "Yes, the yellow inland markers indicate the wet weather detour.",
+        "ttft_ms": 146.36147767305374,
+        "e2e_ms": 423.96753281354904,
+        "truncated": false,
+        "question": "Which markers indicate the wet weather detour?",
+        "fact_found": true
+      },
+      {
+        "answer": "Lifeguards are on duty on Saturdays.",
+        "ttft_ms": 145.9304615855217,
+        "e2e_ms": 407.07871317863464,
+        "truncated": false,
+        "question": "In which months are lifeguards on duty?",
+        "fact_found": false
+      },
+      {
+        "answer": "The visitor centre is opposite Central Station.",
+        "ttft_ms": 281.7433178424835,
+        "e2e_ms": 396.2075039744377,
+        "truncated": false,
+        "question": "Where is the visitor centre?",
+        "fact_found": true
+      },
+      {
+        "answer": "Large bags must stay in the free lockers.",
+        "ttft_ms": 281.4057916402817,
+        "e2e_ms": 406.95514529943466,
+        "truncated": false,
+        "question": "How much does it cost to store a bag?",
+        "fact_found": false
+      },
+      {
+        "answer": "The center keeps lost property for 30 days.",
+        "ttft_ms": 276.1557698249817,
+        "e2e_ms": 406.9392830133438,
+        "truncated": false,
+        "question": "How long does the centre keep lost property?",
+        "fact_found": true
+      },
+      {
+        "answer": "After closing, you should use the secure box beside the main entrance.",
+        "ttft_ms": 83.74204486608505,
+        "e2e_ms": 154.86501902341843,
+        "truncated": false,
+        "question": "Where can I return an audio guide after closing?",
+        "fact_found": true
+      }
+    ]
+  },
+  {
+    "mode": "vllm",
+    "policy": [32, 0, 1],
+    "clients": 8,
+    "hits": 11,
+    "cut": 0,
+    "p95_ttft_ms": 514.6442353725433,
+    "p95_e2e_ms": 1323.54486733675,
+    "seconds": 1.487482637166977,
+    "samples": [
+      {
+        "answer": "The accessible route starts at the south gate.",
+        "ttft_ms": 134.3138962984085,
+        "e2e_ms": 650.6211087107658,
+        "truncated": false,
+        "question": "Which gate starts the accessible garden route?",
+        "fact_found": true
+      },
+      {
+        "answer": "Adults pay 9 credits for entry to the glasshouse.",
+        "ttft_ms": 133.9719593524933,
+        "e2e_ms": 828.1067311763763,
+        "truncated": false,
+        "question": "How much is adult admission to the glasshouse?",
+        "fact_found": false
+      },
+      {
+        "answer": "The orchid room is closed on Wednesdays for maintenance.",
+        "ttft_ms": 514.6442353725433,
+        "e2e_ms": 845.3492596745491,
+        "truncated": false,
+        "question": "When is the orchid room closed for maintenance?",
+        "fact_found": true
+      },
+      {
+        "answer": "To park your bike at the botanical garden, you should reserve a bicycle space at the pier office before boarding the ferry.",
+        "ttft_ms": 514.4380033016205,
+        "e2e_ms": 1323.54486733675,
+        "truncated": false,
+        "question": "Where can I park my bike at the garden?",
+        "fact_found": false
+      },
+      {
+        "answer": "A library tablet can be borrowed for up to two hours.",
+        "ttft_ms": 513.9646083116531,
+        "e2e_ms": 827.3052647709846,
+        "truncated": false,
+        "question": "How long can a visitor borrow a library tablet?",
+        "fact_found": true
+      },
+      {
+        "answer": "To borrow a tablet, you should book at least one day ahead.",
+        "ttft_ms": 513.7200206518173,
+        "e2e_ms": 954.0511816740036,
+        "truncated": false,
+        "question": "What document do I need to borrow a tablet?",
+        "fact_found": false
+      },
+      {
+        "answer": "The quiet study room is upstairs.",
+        "ttft_ms": 513.2380723953247,
+        "e2e_ms": 630.474865436554,
+        "truncated": false,
+        "question": "Where is the quiet study room?",
+        "fact_found": true
+      },
+      {
+        "answer": "The Saturday reading session begins at 10:30.",
+        "ttft_ms": 512.895867228508,
+        "e2e_ms": 843.407042324543,
+        "truncated": false,
+        "question": "What time does the Saturday reading session begin?",
+        "fact_found": true
+      },
+      {
+        "answer": "The coastal trail starts at the old railway bridge.",
+        "ttft_ms": 89.48050439357758,
+        "e2e_ms": 553.4430220723152,
+        "truncated": false,
+        "question": "Where does the coastal trail start?",
+        "fact_found": true
+      },
+      {
+        "answer": "The coastal trail is 8 kilometers long.",
+        "ttft_ms": 144.4922685623169,
+        "e2e_ms": 536.4459306001663,
+        "truncated": false,
+        "question": "How long is the coastal trail in kilometres?",
+        "fact_found": true
+      },
+      {
+        "answer": "Yes, the yellow inland markers indicate the wet weather detour.",
+        "ttft_ms": 127.80369073152542,
+        "e2e_ms": 544.713132083416,
+        "truncated": false,
+        "question": "Which markers indicate the wet weather detour?",
+        "fact_found": true
+      },
+      {
+        "answer": "Lifeguards are on duty on Saturdays.",
+        "ttft_ms": 127.41607427597046,
+        "e2e_ms": 495.823509991169,
+        "truncated": false,
+        "question": "In which months are lifeguards on duty?",
+        "fact_found": false
+      },
+      {
+        "answer": "The visitor centre is opposite Central Station.",
+        "ttft_ms": 218.4460237622261,
+        "e2e_ms": 461.6381749510765,
+        "truncated": false,
+        "question": "Where is the visitor centre?",
+        "fact_found": true
+      },
+      {
+        "answer": "Large bags must stay in the free lockers.",
+        "ttft_ms": 218.1927040219307,
+        "e2e_ms": 494.6849048137665,
+        "truncated": false,
+        "question": "How much does it cost to store a bag?",
+        "fact_found": false
+      },
+      {
+        "answer": "The center keeps lost property for 30 days.",
+        "ttft_ms": 180.6354597210884,
+        "e2e_ms": 417.2990322113037,
+        "truncated": false,
+        "question": "How long does the centre keep lost property?",
+        "fact_found": true
+      },
+      {
+        "answer": "After closing, you should use the secure box beside the main entrance.",
+        "ttft_ms": 88.15591037273407,
+        "e2e_ms": 299.86734688282013,
+        "truncated": false,
+        "question": "Where can I return an audio guide after closing?",
+        "fact_found": true
+      }
+    ]
+  },
+  {
+    "mode": "sglang",
+    "policy": [32, 0, 1],
+    "clients": 8,
+    "hits": 13,
+    "cut": 0,
+    "p95_ttft_ms": 476.14432126283646,
+    "p95_e2e_ms": 1420.8165109157562,
+    "seconds": 2.1590455695986748,
+    "samples": [
+      {
+        "answer": "The accessible route starts at the south gate.",
+        "ttft_ms": 346.06803208589554,
+        "e2e_ms": 674.593098461628,
+        "truncated": false,
+        "question": "Which gate starts the accessible garden route?",
+        "fact_found": true
+      },
+      {
+        "answer": "Adult admission to the glasshouse costs 4 credits.",
+        "ttft_ms": 345.9351435303688,
+        "e2e_ms": 774.1514295339584,
+        "truncated": false,
+        "question": "How much is adult admission to the glasshouse?",
+        "fact_found": true
+      },
+      {
+        "answer": "The orchid room is closed on Wednesdays for maintenance.",
+        "ttft_ms": 345.6883430480957,
+        "e2e_ms": 1025.2980068325996,
+        "truncated": false,
+        "question": "When is the orchid room closed for maintenance?",
+        "fact_found": true
+      },
+      {
+        "answer": "You can park your bicycle at the botanical garden's accessible viewing deck.",
+        "ttft_ms": 345.2032506465912,
+        "e2e_ms": 1074.5041891932487,
+        "truncated": false,
+        "question": "Where can I park my bike at the garden?",
+        "fact_found": false
+      },
+      {
+        "answer": "A library tablet can be borrowed for two hours.",
+        "ttft_ms": 345.1355919241905,
+        "e2e_ms": 723.2605367898941,
+        "truncated": false,
+        "question": "How long can a visitor borrow a library tablet?",
+        "fact_found": true
+      },
+      {
+        "answer": "To borrow a tablet, you need a photo ID.",
+        "ttft_ms": 344.60096061229706,
+        "e2e_ms": 772.9246467351913,
+        "truncated": false,
+        "question": "What document do I need to borrow a tablet?",
+        "fact_found": true
+      },
+      {
+        "answer": "The quiet study room is upstairs.",
+        "ttft_ms": 476.14432126283646,
+        "e2e_ms": 973.350502550602,
+        "truncated": false,
+        "question": "Where is the quiet study room?",
+        "fact_found": true
+      },
+      {
+        "answer": "The Saturday reading session begins at 10:30.",
+        "ttft_ms": 475.6076708436012,
+        "e2e_ms": 1420.8165109157562,
+        "truncated": false,
+        "question": "What time does the Saturday reading session begin?",
+        "fact_found": true
+      },
+      {
+        "answer": "The coastal trail starts at the old railway bridge.",
+        "ttft_ms": 149.494506418705,
+        "e2e_ms": 947.0755979418755,
+        "truncated": false,
+        "question": "Where does the coastal trail start?",
+        "fact_found": true
+      },
+      {
+        "answer": "The coastal trail is 8 kilometers long.",
+        "ttft_ms": 150.51168203353882,
+        "e2e_ms": 797.5538671016693,
+        "truncated": false,
+        "question": "How long is the coastal trail in kilometres?",
+        "fact_found": true
+      },
+      {
+        "answer": "The yellow inland markers indicate the wet weather detour.",
+        "ttft_ms": 151.81699395179749,
+        "e2e_ms": 898.2473909854889,
+        "truncated": false,
+        "question": "Which markers indicate the wet weather detour?",
+        "fact_found": true
+      },
+      {
+        "answer": "Lifeguards are on duty on Saturdays.",
+        "ttft_ms": 151.48384869098663,
+        "e2e_ms": 847.0453098416328,
+        "truncated": false,
+        "question": "In which months are lifeguards on duty?",
+        "fact_found": false
+      },
+      {
+        "answer": "The visitor centre is opposite Central Station.",
+        "ttft_ms": 150.45147389173508,
+        "e2e_ms": 697.0579847693443,
+        "truncated": false,
+        "question": "Where is the visitor centre?",
+        "fact_found": true
+      },
+      {
+        "answer": "Large bags must stay in the free lockers.",
+        "ttft_ms": 151.110902428627,
+        "e2e_ms": 745.6779256463051,
+        "truncated": false,
+        "question": "How much does it cost to store a bag?",
+        "fact_found": false
+      },
+      {
+        "answer": "The visitor centre keeps lost property for 30 days.",
+        "ttft_ms": 151.89097821712494,
+        "e2e_ms": 793.8185930252075,
+        "truncated": false,
+        "question": "How long does the centre keep lost property?",
+        "fact_found": true
+      },
+      {
+        "answer": "After closing, use the secure box beside the main entrance.",
+        "ttft_ms": 147.82440662384033,
+        "e2e_ms": 734.1597154736519,
+        "truncated": false,
+        "question": "Where can I return an audio guide after closing?",
+        "fact_found": true
+      }
+    ]
+  }
+]

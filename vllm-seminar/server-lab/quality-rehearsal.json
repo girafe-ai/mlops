@@ -1,0 +1,562 @@
+[
+  {
+    "max_tokens": 2,
+    "temperature": 0,
+    "top_p": 1,
+    "hits": 0,
+    "cut": 16,
+    "mean_tokens": 2,
+    "p95_ms": 527.3,
+    "batch_s": 1.04,
+    "samples": [
+      {
+        "question": "How much is an adult return ferry ticket?",
+        "answer": "An adult",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 499.6
+      },
+      {
+        "question": "When does the last ferry leave Pine Island?",
+        "answer": "The last",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 499.7
+      },
+      {
+        "question": "How many bicycles fit on the ferry?",
+        "answer": "Each ferry",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 526.4
+      },
+      {
+        "question": "How long is the crossing to Pine Island?",
+        "answer": "The crossing",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 527.2
+      },
+      {
+        "question": "Which day is the lighthouse museum closed?",
+        "answer": "The l",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 525.9
+      },
+      {
+        "question": "How many steps lead up the lighthouse tower?",
+        "answer": "The l",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 527.3
+      },
+      {
+        "question": "Where do I meet the museum guide?",
+        "answer": "To meet",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 526.5
+      },
+      {
+        "question": "What time does the museum tour start?",
+        "answer": "The museum",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 526.9
+      },
+      {
+        "question": "Which tram line goes to the ferry?",
+        "answer": "Line ",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 514.2
+      },
+      {
+        "question": "How much does a tram day pass cost?",
+        "answer": "A day",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 513.6
+      },
+      {
+        "question": "When does the last tram leave Pier 3?",
+        "answer": "The last",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 505.5
+      },
+      {
+        "question": "Where should I get off the tram for the museum?",
+        "answer": "To get",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 505.3
+      },
+      {
+        "question": "When do the fish stalls close?",
+        "answer": "The fish",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 505.1
+      },
+      {
+        "question": "Where is the market drinking fountain?",
+        "answer": "The public",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 504.9
+      },
+      {
+        "question": "How much is the shopping basket deposit?",
+        "answer": "The large",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 505.1
+      },
+      {
+        "question": "When is the bread workshop?",
+        "answer": "The bread",
+        "fact_found": false,
+        "truncated": true,
+        "tokens": 2,
+        "ms": 504.3
+      }
+    ]
+  },
+  {
+    "max_tokens": 32,
+    "temperature": 0,
+    "top_p": 1,
+    "hits": 13,
+    "cut": 0,
+    "mean_tokens": 13.1,
+    "p95_ms": 1137.2,
+    "batch_s": 1.45,
+    "samples": [
+      {
+        "question": "How much is an adult return ferry ticket?",
+        "answer": "An adult return ferry ticket costs 12 credits.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 720.3
+      },
+      {
+        "question": "When does the last ferry leave Pine Island?",
+        "answer": "The last ferry leaving Pine Island is at 19:30.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 16,
+        "ms": 1049.5
+      },
+      {
+        "question": "How many bicycles fit on the ferry?",
+        "answer": "Each ferry sailboat accommodates up to four bicycles.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 793.9
+      },
+      {
+        "question": "How long is the crossing to Pine Island?",
+        "answer": "The crossing to Pine Island takes 25 minutes.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 794.1
+      },
+      {
+        "question": "Which day is the lighthouse museum closed?",
+        "answer": "The lighthouse museum is closed on Mondays.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 10,
+        "ms": 702.5
+      },
+      {
+        "question": "How many steps lead up the lighthouse tower?",
+        "answer": "The lighthouse tower has 114 steps.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 793.6
+      },
+      {
+        "question": "Where do I meet the museum guide?",
+        "answer": "To meet the museum guide, you should visit the red door in the courtyard.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 17,
+        "ms": 1137.2
+      },
+      {
+        "question": "What time does the museum tour start?",
+        "answer": "The museum tour starts at noon.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 8,
+        "ms": 611.8
+      },
+      {
+        "question": "Which tram line goes to the ferry?",
+        "answer": "Line 4 goes to the ferry.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 9,
+        "ms": 541.3
+      },
+      {
+        "question": "How much does a tram day pass cost?",
+        "answer": "A day pass to the blue tram costs 6 credits.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 13,
+        "ms": 604.5
+      },
+      {
+        "question": "When does the last tram leave Pier 3?",
+        "answer": "The last tram leaves Pier 3 at 23:10.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 16,
+        "ms": 652.4
+      },
+      {
+        "question": "Where should I get off the tram for the museum?",
+        "answer": "To get off the tram for the museum, you should take line 4 to Market Square.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 20,
+        "ms": 653.5
+      },
+      {
+        "question": "When do the fish stalls close?",
+        "answer": "The fish stalls close an hour earlier than the ferry departs.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 14,
+        "ms": 561.4
+      },
+      {
+        "question": "Where is the market drinking fountain?",
+        "answer": "The public drinking fountain is located by the east entrance.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 529.3
+      },
+      {
+        "question": "How much is the shopping basket deposit?",
+        "answer": "The large bags must stay in the free lockers.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 323.1
+      },
+      {
+        "question": "When is the bread workshop?",
+        "answer": "The bread workshop is located at the north exit of the botanical garden.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 15,
+        "ms": 308.8
+      }
+    ]
+  },
+  {
+    "max_tokens": 32,
+    "temperature": 0.8,
+    "top_p": 1,
+    "hits": 11,
+    "cut": 0,
+    "mean_tokens": 14.4,
+    "p95_ms": 1124.9,
+    "batch_s": 1.52,
+    "samples": [
+      {
+        "question": "How much is an adult return ferry ticket?",
+        "answer": "An adult return ferry ticket for the ferry ride to Pine Island costs 12 credits.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 19,
+        "ms": 1124.9
+      },
+      {
+        "question": "When does the last ferry leave Pine Island?",
+        "answer": "The last ferry leaves Pine Island at 19:30.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 15,
+        "ms": 902.3
+      },
+      {
+        "question": "How many bicycles fit on the ferry?",
+        "answer": "According to the guide, each yacht floating on the island carries **four** bicycles.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 18,
+        "ms": 1124.4
+      },
+      {
+        "question": "How long is the crossing to Pine Island?",
+        "answer": "The crossing to Pine Island takes 25 minutes.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 751.8
+      },
+      {
+        "question": "Which day is the lighthouse museum closed?",
+        "answer": "The lighthouse museum is closed on Tuesdays.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 11,
+        "ms": 734.2
+      },
+      {
+        "question": "How many steps lead up the lighthouse tower?",
+        "answer": "There are 114 steps leading up the lighthouse tower.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 15,
+        "ms": 917.2
+      },
+      {
+        "question": "Where do I meet the museum guide?",
+        "answer": "You should meet the guide at the red door in the courtyard.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 14,
+        "ms": 900.3
+      },
+      {
+        "question": "What time does the museum tour start?",
+        "answer": "The museum tour starting time is noon.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 9,
+        "ms": 641.3
+      },
+      {
+        "question": "Which tram line goes to the ferry?",
+        "answer": "Line 4 leads you to the ferry.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 10,
+        "ms": 606.9
+      },
+      {
+        "question": "How much does a tram day pass cost?",
+        "answer": "A day pass to the blue tram costs 6 credits.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 13,
+        "ms": 600.8
+      },
+      {
+        "question": "When does the last tram leave Pier 3?",
+        "answer": "The last tram to leave Pier 3 departs at 23:10.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 19,
+        "ms": 699.7
+      },
+      {
+        "question": "Where should I get off the tram for the museum?",
+        "answer": "To get off the tram for the museum, you should meet at the red door in the courtyard.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 21,
+        "ms": 611.9
+      },
+      {
+        "question": "When do the fish stalls close?",
+        "answer": "The fish stalls close an hour earlier than Monday.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 11,
+        "ms": 450.9
+      },
+      {
+        "question": "Where is the market drinking fountain?",
+        "answer": "The public drinking fountain is located by the east entrance of the covered market.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 16,
+        "ms": 533.8
+      },
+      {
+        "question": "How much is the shopping basket deposit?",
+        "answer": "Large bags must stay in the free lockers.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 11,
+        "ms": 295.0
+      },
+      {
+        "question": "When is the bread workshop?",
+        "answer": "The bread workshop is located at 11:00 on Saturdays.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 16,
+        "ms": 374.1
+      }
+    ]
+  },
+  {
+    "max_tokens": 32,
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "hits": 11,
+    "cut": 0,
+    "mean_tokens": 15.2,
+    "p95_ms": 1475.7,
+    "batch_s": 1.54,
+    "samples": [
+      {
+        "question": "How much is an adult return ferry ticket?",
+        "answer": "An adult return ferry ticket for the ferry ride to Pine Island costs 12 credits.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 19,
+        "ms": 1122.7
+      },
+      {
+        "question": "When does the last ferry leave Pine Island?",
+        "answer": "The last ferry leaves Pine Island at 19:30.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 15,
+        "ms": 903.9
+      },
+      {
+        "question": "How many bicycles fit on the ferry?",
+        "answer": "According to the guide, each sailboat (ferry) on the ferry leaves the island with **four** rooms for bicycles reserved at the pier office.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 32,
+        "ms": 1475.7
+      },
+      {
+        "question": "How long is the crossing to Pine Island?",
+        "answer": "The crossing to Pine Island takes 25 minutes.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 12,
+        "ms": 754.1
+      },
+      {
+        "question": "Which day is the lighthouse museum closed?",
+        "answer": "The lighthouse museum is closed on Tuesdays.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 11,
+        "ms": 736.3
+      },
+      {
+        "question": "How many steps lead up the lighthouse tower?",
+        "answer": "There are 114 steps leading up the lighthouse tower.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 15,
+        "ms": 919.4
+      },
+      {
+        "question": "Where do I meet the museum guide?",
+        "answer": "You should meet the guide at the red door in the courtyard.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 14,
+        "ms": 902.5
+      },
+      {
+        "question": "What time does the museum tour start?",
+        "answer": "The museum tour starts at noon.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 8,
+        "ms": 626.3
+      },
+      {
+        "question": "Which tram line goes to the ferry?",
+        "answer": "Line 4 leads you to the ferry.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 10,
+        "ms": 511.1
+      },
+      {
+        "question": "How much does a tram day pass cost?",
+        "answer": "A day pass to the blue tram costs 6 credits.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 13,
+        "ms": 619.6
+      },
+      {
+        "question": "When does the last tram leave Pier 3?",
+        "answer": "The last tram to leave Pier 3 departs at 23:10.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 19,
+        "ms": 721.5
+      },
+      {
+        "question": "Where should I get off the tram for the museum?",
+        "answer": "To get off the tram for the museum, you should meet at the red door in the courtyard.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 21,
+        "ms": 634.7
+      },
+      {
+        "question": "When do the fish stalls close?",
+        "answer": "The fish stalls close an hour earlier than Monday.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 11,
+        "ms": 470.2
+      },
+      {
+        "question": "Where is the market drinking fountain?",
+        "answer": "The public drinking fountain is located by the east entrance of the covered market.",
+        "fact_found": true,
+        "truncated": false,
+        "tokens": 16,
+        "ms": 555.8
+      },
+      {
+        "question": "How much is the shopping basket deposit?",
+        "answer": "Large bags must stay in the free lockers.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 11,
+        "ms": 319.4
+      },
+      {
+        "question": "When is the bread workshop?",
+        "answer": "The bread workshop is located at 11:00 on Saturdays.",
+        "fact_found": false,
+        "truncated": false,
+        "tokens": 16,
+        "ms": 399.2
+      }
+    ]
+  }
+]

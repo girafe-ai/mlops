@@ -1,0 +1,1102 @@
+[
+  {
+    "data": {
+      "review_id": 1,
+      "text": "The product arrived quickly and works exactly as expected."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9534,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 2,
+      "text": "The app keeps crashing whenever I try to open my profile."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7257,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 3,
+      "text": "The service was okay, but nothing special."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5562,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["neutral"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 4,
+      "text": "I really liked the design and the build quality."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9744,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 5,
+      "text": "The delivery was late and the box was damaged."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8824,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 6,
+      "text": "The hotel room was clean, but the location was inconvenient."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5479,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 7,
+      "text": "Customer support answered my question in less than five minutes."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5763,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 8,
+      "text": "The food was cold and the portions were too small."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8332,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 9,
+      "text": "The website is simple to use and easy to understand."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9175,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 10,
+      "text": "The movie was average and I probably would not watch it again."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9335,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 11,
+      "text": "The headphones sound great and feel comfortable."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9757,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 12,
+      "text": "The installation process was confusing and frustrating."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9148,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 13,
+      "text": "The restaurant was quiet, and the meal was acceptable."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7576,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 14,
+      "text": "I am very happy with this purchase."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9864,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 15,
+      "text": "The battery stopped working after two days."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7065,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 16,
+      "text": "The course explained the basics clearly and helped me a lot."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9433,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 17,
+      "text": "The package arrived on time, but the product looked different from the picture."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.6714,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["neutral"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 18,
+      "text": "The staff were friendly and made us feel welcome."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9608,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 19,
+      "text": "The software update made the system slower."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.659,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 20,
+      "text": "The book was informative, though some chapters were repetitive."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7357,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 21,
+      "text": "This camera takes sharp photos even in low light."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5496,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 22,
+      "text": "The chair is uncomfortable and feels cheaply made."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8691,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 23,
+      "text": "The meeting was useful, but a little too long."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.4759,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["neutral"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 24,
+      "text": "The coffee tasted fresh and the service was excellent."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9826,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 25,
+      "text": "The instructions were unclear, and I could not finish the setup."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9194,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 26,
+      "text": "The room had everything I needed for a short stay."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8277,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 27,
+      "text": "The phone is fast, reliable, and easy to use."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9636,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 28,
+      "text": "The screen froze several times during the presentation."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5711,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 29,
+      "text": "The event was organized reasonably well."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9268,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 30,
+      "text": "The shoes fit perfectly and are very comfortable."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9732,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 31,
+      "text": "The delivery driver left the package at the wrong address."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7352,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 32,
+      "text": "The lesson covered the topic, but it did not go very deep."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5223,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 33,
+      "text": "The interface looks modern and works smoothly."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9036,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 34,
+      "text": "The table arrived with scratches on the surface."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5497,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["neutral"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 35,
+      "text": "The train journey was normal and arrived close to schedule."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.6248,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 36,
+      "text": "The game is fun, creative, and worth the price."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9625,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 37,
+      "text": "The printer often jams and wastes paper."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7967,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 38,
+      "text": "The product description was accurate, but the color was slightly different."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7668,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["neutral"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 39,
+      "text": "The doctor explained everything carefully and respectfully."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.518,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 40,
+      "text": "The checkout process failed twice before my payment worked."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8117,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 41,
+      "text": "The museum was interesting and the exhibits were well presented."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9833,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 42,
+      "text": "The soup was too salty and the bread was stale."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8763,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 43,
+      "text": "The lecture was neither bad nor especially impressive."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.648,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 44,
+      "text": "The laptop runs quietly and handles my daily work very well."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.8563,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 45,
+      "text": "The order was missing two items."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5576,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 46,
+      "text": "The gym has basic equipment and average facilities."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.6238,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 47,
+      "text": "The new update fixed the main problem I had."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.5654,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["neutral"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 48,
+      "text": "The jacket looks nice, but the material feels average."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.7295,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 49,
+      "text": "The taxi driver was rude and took a longer route."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.876,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["negative"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "review_id": 50,
+      "text": "The store was clean, the staff were polite, and the prices were fair."
+    },
+    "predictions": [
+      {
+        "model_version": "twitter-roberta-base-sentiment-latest-onnx-int8-f3ec4d0",
+        "score": 0.9237,
+        "result": [
+          {
+            "from_name": "sentiment",
+            "to_name": "review",
+            "type": "choices",
+            "value": {
+              "choices": ["positive"]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+<View>
+  <Header value="Customer review" />
+  <Text name="review" value="$review" />
+  <Header value="Response A" />
+  <Text name="answer_a" value="$answer_a" />
+  <Header value="Response B" />
+  <Text name="answer_b" value="$answer_b" />
+  <Choices name="winner" toName="review" choice="single" required="true">
+    <Choice value="A" />
+    <Choice value="B" />
+    <Choice value="Tie" />
+  </Choices>
+</View>
